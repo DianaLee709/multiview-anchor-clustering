@@ -1,6 +1,6 @@
 # Multi-view Subspace Clustering Method Based on Anchor Graph Learning
 
-**基于锚点图学习的多视图子空间聚类方法｜本科毕业论文的 MATLAB 复核版**
+**基于锚点图学习的多视图子空间聚类方法｜MATLAB**
 
 同一个样本有多种特征表示。这个项目用不同视图的特征共同学习一个锚点系数矩阵，再根据系数构造样本图并做谱聚类。重点是把聚类、标签匹配和重复实验分开，让不同随机初始化下的表现可检查。
 
